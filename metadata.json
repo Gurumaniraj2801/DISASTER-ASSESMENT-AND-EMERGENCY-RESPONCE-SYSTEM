@@ -1,0 +1,6 @@
+{
+  "name": "AegisRecon — Disaster Assessment Decision Support",
+  "description": "Hackathon prototype combining UAV/satellite imagery, geospatial overlays, transparent priority scoring, and Gemini-grounded response summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
